@@ -1,0 +1,130 @@
+{
+  "best_model": "logistic_regression",
+  "comparison": {
+    "naive_bayes": {
+      "cv_accuracy_mean": 0.7292,
+      "cv_accuracy_std": 0.0373,
+      "test_accuracy": 0.8333,
+      "test_macro_f1": 0.8282
+    },
+    "linear_svc_calibrated": {
+      "cv_accuracy_mean": 0.7417,
+      "cv_accuracy_std": 0.0537,
+      "test_accuracy": 0.85,
+      "test_macro_f1": 0.8474
+    },
+    "logistic_regression": {
+      "cv_accuracy_mean": 0.7542,
+      "cv_accuracy_std": 0.0425,
+      "test_accuracy": 0.8333,
+      "test_macro_f1": 0.8288
+    }
+  },
+  "holdout_report": {
+    "account_help": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "bot_identity": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 4.0
+    },
+    "cancel_order": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "complaint": {
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1-score": 0.5,
+      "support": 4.0
+    },
+    "contact_human": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 4.0
+    },
+    "discounts": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "goodbye": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1-score": 0.6666666666666666,
+      "support": 4.0
+    },
+    "greeting": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "order_status": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 4.0
+    },
+    "payment_methods": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "product_availability": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 4.0
+    },
+    "return_refund": {
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1-score": 0.8888888888888888,
+      "support": 4.0
+    },
+    "shipping_info": {
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1-score": 0.75,
+      "support": 4.0
+    },
+    "thanks": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "working_hours": {
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1-score": 0.8571428571428571,
+      "support": 4.0
+    },
+    "accuracy": 0.8333333333333334,
+    "macro avg": {
+      "precision": 0.8500000000000001,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8288359788359789,
+      "support": 60.0
+    },
+    "weighted avg": {
+      "precision": 0.8500000000000001,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8288359788359789,
+      "support": 60.0
+    }
+  },
+  "n_train": 240,
+  "n_test": 60
+}

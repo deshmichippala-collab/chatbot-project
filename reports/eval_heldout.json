@@ -1,0 +1,141 @@
+{
+  "heldout_accuracy": 0.9,
+  "n": 60,
+  "per_intent": {
+    "greeting": [
+      2,
+      4
+    ],
+    "goodbye": [
+      4,
+      4
+    ],
+    "thanks": [
+      4,
+      4
+    ],
+    "order_status": [
+      3,
+      4
+    ],
+    "cancel_order": [
+      3,
+      4
+    ],
+    "return_refund": [
+      3,
+      4
+    ],
+    "shipping_info": [
+      4,
+      4
+    ],
+    "payment_methods": [
+      4,
+      4
+    ],
+    "discounts": [
+      3,
+      4
+    ],
+    "working_hours": [
+      4,
+      4
+    ],
+    "account_help": [
+      4,
+      4
+    ],
+    "contact_human": [
+      4,
+      4
+    ],
+    "bot_identity": [
+      4,
+      4
+    ],
+    "product_availability": [
+      4,
+      4
+    ],
+    "complaint": [
+      4,
+      4
+    ]
+  },
+  "threshold_sweep": [
+    [
+      0.0,
+      0.9,
+      0.0
+    ],
+    [
+      0.2,
+      0.9,
+      0.2
+    ],
+    [
+      0.3,
+      0.9,
+      0.3333333333333333
+    ],
+    [
+      0.35,
+      0.9,
+      0.5333333333333333
+    ],
+    [
+      0.4,
+      0.9,
+      0.6
+    ],
+    [
+      0.5,
+      0.8333333333333334,
+      0.8
+    ],
+    [
+      0.6,
+      0.7666666666666667,
+      0.8666666666666667
+    ]
+  ],
+  "misclassified": [
+    [
+      "good day to you",
+      "greeting",
+      "goodbye",
+      0.7
+    ],
+    [
+      "hi, is someone available?",
+      "greeting",
+      "product_availability",
+      0.39
+    ],
+    [
+      "I need an update on my delivery",
+      "order_status",
+      "account_help",
+      0.25
+    ],
+    [
+      "I'd like to call off my purchase",
+      "cancel_order",
+      "contact_human",
+      0.52
+    ],
+    [
+      "I'd like to get reimbursed for a faulty item",
+      "return_refund",
+      "contact_human",
+      0.3
+    ],
+    [
+      "are you running any sales",
+      "discounts",
+      "bot_identity",
+      0.54
+    ]
+  ]
+}

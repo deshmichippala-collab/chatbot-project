@@ -1,0 +1,24 @@
+{
+  "in_scope": [
+    ["good day to you","greeting"],["hey, hope you're doing well","greeting"],["hello team","greeting"],["hi, is someone available?","greeting"],
+    ["farewell, and thanks again","goodbye"],["I'm signing off now","goodbye"],["ok bye then","goodbye"],["talk later","goodbye"],
+    ["thanks so much for that","thanks"],["I really appreciate the help","thanks"],["cool, thank you!","thanks"],["thank u","thanks"],
+    ["where's my shipment right now","order_status"],["can you tell me when my order will get here","order_status"],["I need an update on my delivery","order_status"],["has my package been dispatched","order_status"],
+    ["please cancel the order I made yesterday","cancel_order"],["I'd like to call off my purchase","cancel_order"],["how can I cancel my order","cancel_order"],["don't ship my order, cancel it","cancel_order"],
+    ["what's the process to return a product","return_refund"],["I'd like to get reimbursed for a faulty item","return_refund"],["how do refunds work","return_refund"],["can I exchange this for another one","return_refund"],
+    ["how many days will delivery take","shipping_info"],["do you charge for shipping","shipping_info"],["can you ship abroad","shipping_info"],["is express shipping an option","shipping_info"],
+    ["can I pay using a card","payment_methods"],["is cash on delivery accepted","payment_methods"],["which payment options do you support","payment_methods"],["do you accept UPI payments","payment_methods"],
+    ["any coupon codes available","discounts"],["is there a discount for new customers","discounts"],["how do I redeem a promo code","discounts"],["are you running any sales","discounts"],
+    ["when does customer support open","working_hours"],["what are your business hours","working_hours"],["are you open on saturdays","working_hours"],["is support available at night","working_hours"],
+    ["I can't remember my password","account_help"],["how do I update my email on my account","account_help"],["I am unable to sign in","account_help"],["how can I change my delivery address in my profile","account_help"],
+    ["I need to talk to a person","contact_human"],["connect me with an agent please","contact_human"],["what's the support phone number","contact_human"],["let me speak to customer service","contact_human"],
+    ["what's your name","bot_identity"],["are you a machine","bot_identity"],["what are you able to do","bot_identity"],["who is this","bot_identity"],
+    ["is this product still in stock","product_availability"],["when will this be available again","product_availability"],["do you have this in a bigger size","product_availability"],["is this available in black","product_availability"],
+    ["I'm really upset about my order","complaint"],["the item I got was defective and I'm angry","complaint"],["this service is awful","complaint"],["I want to raise a complaint","complaint"]
+  ],
+  "out_of_scope": [
+    "what is the capital of France","who won the cricket world cup","tell me a joke about cats","how do I bake a chocolate cake","what's the weather like in Hyderabad",
+    "explain quantum entanglement","write a python script to sort a list","recommend a good movie","what is the meaning of life","how tall is mount everest",
+    "who is the prime minister of India","translate good morning to French","what is 25 times 17","best stocks to buy this year","how do I lose weight fast"
+  ]
+}

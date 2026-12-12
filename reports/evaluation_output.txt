@@ -1,0 +1,35 @@
+Held-out paraphrase accuracy: 54/60 = 90.0%
+
+Per-intent coverage (correct/total):
+  account_help           4/4
+  bot_identity           4/4
+  cancel_order           3/4
+  complaint              4/4
+  contact_human          4/4
+  discounts              3/4
+  goodbye                4/4
+  greeting               2/4
+  order_status           3/4
+  payment_methods        4/4
+  product_availability   4/4
+  return_refund          3/4
+  shipping_info          4/4
+  thanks                 4/4
+  working_hours          4/4
+
+Misclassified:
+   ('good day to you', 'greeting', 'goodbye', 0.7)
+   ('hi, is someone available?', 'greeting', 'product_availability', 0.39)
+   ('I need an update on my delivery', 'order_status', 'account_help', 0.25)
+   ("I'd like to call off my purchase", 'cancel_order', 'contact_human', 0.52)
+   ("I'd like to get reimbursed for a faulty item", 'return_refund', 'contact_human', 0.3)
+   ('are you running any sales', 'discounts', 'bot_identity', 0.54)
+
+Threshold  in-scope correct-answer rate  out-of-scope rejection rate
+  0.00          90.0%                         0.0%
+  0.20          90.0%                        20.0%
+  0.30          90.0%                        33.3%
+  0.35          90.0%                        53.3%
+  0.40          90.0%                        60.0%
+  0.50          83.3%                        80.0%
+  0.60          76.7%                        86.7%
